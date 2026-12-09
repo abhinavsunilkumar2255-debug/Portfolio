@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Abhinav.s, a first-year BCA student at Jain University Kochi.">
+  <title>Abhinav.s | BCA Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">Abhinav<span>.s</span></a>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#activities">Activities</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-btn" id="themeToggle" aria-label="Switch dark or light mode">☾</button>
+      <button class="icon-btn hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="floaters" aria-hidden="true">
+        <span style="top:18%;left:6%">&lt;/&gt;</span>
+        <span style="top:70%;left:12%">{ }</span>
+        <span style="top:28%;right:8%">print()</span>
+        <span style="top:78%;right:14%">01101</span>
+        <span style="top:52%;left:46%">;</span>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-hello">Hi, I'm</p>
+          <h1>Abhinav.s</h1>
+          <p class="hero-role">BCA 1st-Year Student · <span id="typing"></span><span class="cursor">|</span></p>
+          <p class="hero-college">Jain University, Kochi</p>
+          <p class="hero-intro">An enthusiastic BCA student passionate about programming, technology, problem-solving, and building creative digital solutions. Currently exploring the world of computer science and developing practical skills through projects and continuous learning.</p>
+          <div class="btn-row">
+            <a href="resume.pdf" class="btn btn-primary" id="resumeBtn" download>Download Resume</a>
+            <a href="#projects" class="btn btn-outline">View My Projects</a>
+          </div>
+          <div class="social-row">
+            <!-- TODO: replace # with your real profile links -->
+            <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <!-- TODO: replace with your photo: <img src="images/profile.jpg" alt="Photo of Abhinav"> -->
+          <div class="photo-frame" role="img" aria-label="Profile photo placeholder">
+            <span>Your photo here</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title reveal">About Me</h2>
+        <div class="about-grid">
+          <article class="card reveal">
+            <h3>Why BCA?</h3>
+            <p>[Write 2–3 sentences about why you chose BCA and what sparked your interest in computers.]</p>
+          </article>
+          <article class="card reveal">
+            <h3>Interests</h3>
+            <p>[Computer science topics and programming areas you enjoy: e.g. problem-solving, web development, Python.]</p>
+          </article>
+          <article class="card reveal">
+            <h3>Learning goals</h3>
+            <p>[What you want to learn this year: e.g. get comfortable with C and Python, build 3 small projects.]</p>
+          </article>
+          <article class="card reveal">
+            <h3>Career aspirations</h3>
+            <p>[Where you would like to be after BCA: e.g. software developer, MCA, data analyst.]</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section alt" id="skills">
+      <div class="container">
+        <h2 class="section-title reveal">Technical Skills</h2>
+        <p class="section-note reveal">Levels show where I am right now, not where I want to be. Click ✕ on a skill to remove it, or edit the list in <code>script.js</code>.</p>
+        <div class="skills-grid" id="skillsGrid"></div>
+        <button class="btn btn-outline small" id="resetSkills">Restore removed skills</button>
+      </div>
+    </section>
+
+    <!-- ===== ACHIEVEMENTS (main section) ===== -->
+    <section class="section achievements" id="achievements">
+      <div class="container">
+        <h2 class="section-title reveal">Achievements</h2>
+        <p class="section-note reveal">Everything below marked <strong>SAMPLE</strong> is a placeholder. Replace it with real achievements only.</p>
+        <div class="filter-row" id="achFilters" role="group" aria-label="Filter achievements by category"></div>
+        <div class="ach-grid" id="achGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section alt" id="projects">
+      <div class="container">
+        <h2 class="section-title reveal">Projects</h2>
+        <p class="section-note reveal">Sample project ideas. Click a card to read more, and add your real repository links.</p>
+        <div class="project-grid" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <h2 class="section-title reveal">Certifications</h2>
+        <p class="section-note reveal">Placeholders only. Add certificates you have actually earned.</p>
+        <div class="cert-grid" id="certGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== ACTIVITIES + EDUCATION ===== -->
+    <section class="section alt" id="activities">
+      <div class="container two-col">
+        <div>
+          <h2 class="section-title reveal">Workshops &amp; Activities</h2>
+          <ol class="timeline" id="activityTimeline"></ol>
+        </div>
+        <div>
+          <h2 class="section-title reveal" id="education">Education</h2>
+          <ol class="timeline" id="educationTimeline"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title reveal">Contact</h2>
+        <div class="contact-grid">
+          <div class="reveal">
+            <p>Want to talk about a project, a study group, or an opportunity? Reach out.</p>
+            <ul class="contact-list">
+              <li><strong>Email:</strong> <a href="mailto:your.email@example.com">your.email@example.com</a></li>
+              <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/" target="_blank" rel="noopener">linkedin.com/in/your-profile</a></li>
+              <li><strong>GitHub:</strong> <a href="https://github.com/" target="_blank" rel="noopener">github.com/your-username</a></li>
+              <li><strong>Location:</strong> Kochi, Kerala</li>
+            </ul>
+          </div>
+          <form class="card reveal" id="contactForm" novalidate>
+            <label for="cName">Name</label>
+            <input type="text" id="cName" name="name" autocomplete="name">
+            <small class="error" id="errName"></small>
+            <label for="cEmail">Email</label>
+            <input type="email" id="cEmail" name="email" autocomplete="email">
+            <small class="error" id="errEmail"></small>
+            <label for="cSubject">Subject</label>
+            <input type="text" id="cSubject" name="subject">
+            <small class="error" id="errSubject"></small>
+            <label for="cMessage">Message</label>
+            <textarea id="cMessage" name="message" rows="5"></textarea>
+            <small class="error" id="errMessage"></small>
+            <button type="submit" class="btn btn-primary">Open in my email app</button>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Abhinav.s · Built with HTML, CSS and JavaScript</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <!-- Certificate preview window -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="icon-btn modal-close" id="modalClose" aria-label="Close preview">✕</button>
+      <h3 id="modalTitle"></h3>
+      <div class="modal-image" id="modalImage"></div>
+      <p id="modalText"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
